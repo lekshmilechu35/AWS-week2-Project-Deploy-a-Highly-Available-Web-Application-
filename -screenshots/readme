@@ -1,0 +1,14 @@
+## Implementation Evidence
+
+The following screenshots provide evidence of the AWS implementation and testing:
+
+1. **Application Load Balancer Configuration** – ALB creation and configuration.
+2. **Target Group Configuration** – Target group setup and health check configuration.
+3. **Healthy Target Status** – Both backend EC2 instances showing healthy status.
+4. **Backend Server 1** – Successful response from Backend Server 1.
+5. **Backend Server 2** – Successful response from Backend Server 2.
+6. **Load Balancer Testing** – Application access through the ALB DNS endpoint.
+
+### Screenshots
+
+All implementation screenshots are available in the `screenshots` folder.
